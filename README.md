@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.jpg" width="100%" alt="Sushant Kadam Banner" />
+  <img src="banner.jpg" width="50%" alt="Sushant Kadam Banner" />
 </div>
 
 <h1 align="center">Sushant Kadam</h1>
