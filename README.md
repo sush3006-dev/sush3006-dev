@@ -1,6 +1,5 @@
-<!-- Banner: change "color" or "text" to restyle. Or replace with your own image: assets/banner.png -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=220&section=header&text=SUSHANT&fontColor=ffffff&fontSize=70&fontAlignY=40&desc=AI%20Application%20Engineer&descAlignY=62&descSize=20" width="100%" alt="Sushant banner"/>
+  <img src="banner.jpg" width="100%" alt="Sushant banner"/>
 </div>
 
 <h1 align="center">Hi 👋, I'm Sushant</h1>
@@ -34,8 +33,7 @@ My goal is simple: write clean code, build reliable software, and grow into an e
 </td>
 <td width="38%" align="center" valign="middle">
 
-<!-- Upload your own image to an "assets" folder in this repo and name it about.png -->
-<img src="assets/about.png" width="260" alt="About illustration"/>
+<img src="about.jpg" width="260" alt="About illustration"/>
 
 </td>
 </tr>
@@ -89,7 +87,7 @@ A frame-generation tool built for the HH Goa 2026 project.
 <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-  <a href="YOUR_GITHUB_URL"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/></a>&nbsp;
+  <a href="https://github.com/sush3006-dev"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/></a>&nbsp;
   <a href="YOUR_LINKEDIN_URL"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"/></a>
 </p>
