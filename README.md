@@ -5,7 +5,7 @@
 <div align="center">
 
 <!-- Replace with your own static banner -->
-<img src="YOUR_STATIC_BANNER_URL" width="100%" alt="Sushant - Engineering"/>
+<img src="https://pin.it/4XQNMG5Sj" width="100%" alt="Sushant - Engineering"/>
 
 <br/>
 
