@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.jpg" width="100%" alt="Sushant banner"/>
+  <img src="banner.jpg" width="50%" alt="Sushant banner"/>
 </div>
 
 <h1 align="center">Hi 👋, I'm Sushant</h1>
