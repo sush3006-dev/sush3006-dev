@@ -21,7 +21,7 @@
   <h3>🚀 About Me</h3>
 </div>
 
-<img align="right" width="250" src="./assets/side-image.png" alt="About Me Visual" />
+<img align="right" width="250" src="./assets/side-image (2).png" alt="About Me Visual" />
 
 I’m a Computer Science engineering student at **JSPM University, Pune**, focused on building fast, minimal, and human-crafted software.
 
