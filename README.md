@@ -80,7 +80,7 @@ Currently shipping **FlatSplit** (a roommate expense tracker), sharpening DSA in
 <div align="center">
   <h3>📈 Activity Graph</h3>
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=sush3006-dev&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=false&border_color=30363D" alt="Activity Graph" width="95%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sush3006-dev&theme=github_dark" alt="Activity Graph" width="90%" />
   </p>
 </div>
 
